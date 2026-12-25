@@ -1,2 +1,3 @@
-# meus-icones-versoes
-Versões do app Meus Ícones (só os APKs; o app se atualiza por aqui)
+# Meus Ícones: versões
+
+Aqui ficam só os APKs do app Meus Ícones. O app lê o `versao.json` e se atualiza sozinho (Ajustes > Atualizar o app).
