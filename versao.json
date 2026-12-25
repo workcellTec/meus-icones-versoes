@@ -1,7 +1,7 @@
 {
-  "codigo": 2,
-  "nome": "1.2",
-  "notas": "Correções de segurança no restauro da cópia e na instalação dos pacotes.",
-  "apk": "meus-icones-1.2.apk",
-  "tamanho": 52480836
+  "codigo": 3,
+  "nome": "1.3",
+  "notas": "O próprio Meus Ícones ganhou ícone nos estilos Ondas e Grafite. Atualize o pacote para ele aparecer.",
+  "apk": "meus-icones-1.3.apk",
+  "tamanho": 52540370
 }
