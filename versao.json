@@ -1,7 +1,7 @@
 {
-  "codigo": 8,
-  "nome": "1.8",
-  "notas": "Criar ícones com IA (Gemini) direto no app: 2 opções para um app, ou todos os que faltam de uma vez. Cada app agora tem as mesmas formas de pôr o ícone: criar com IA, galeria ou pedir só a imagem a outra IA. O pacote é atualizado na hora. Ajustes mostra o gasto com IA e a chave do Gemini.",
-  "apk": "meus-icones-1.8.apk",
-  "tamanho": 53064529
+  "codigo": 9,
+  "nome": "1.9",
+  "notas": "Tela inicial mais simples: mostra só o que falta no pacote em uso, com o botão Resolver. Tocar em qualquer ícone abre a troca dele: gerar 2 opções com o Gemini (aparecem assim que ficam prontas), galeria ou pedir a outra IA. Você vê a opção junto dos outros ícones antes de usar. Outros pacotes ficam em Criar para vários pacotes, escolhendo um por um. Bordas dos ícones gerados mais lisas. Novo: Enviar o app em Ajustes, já com a chave e, se quiser, com os seus ícones.",
+  "apk": "meus-icones-1.9.apk",
+  "tamanho": 53081095
 }
