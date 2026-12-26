@@ -1,7 +1,7 @@
 {
-  "codigo": 7,
-  "nome": "1.7",
-  "notas": "Um pedido só para todos os estilos, com o desenho do logo sem fundo e a imagem do certo e errado. A importação põe cada ícone no estilo certo. Cada estilo tem tipo (escuro, claro, colorido) e descrição, e a tela Estilos ficou separada por tipo.",
-  "apk": "meus-icones-1.7.apk",
-  "tamanho": 52982609
+  "codigo": 8,
+  "nome": "1.8",
+  "notas": "Criar ícones com IA (Gemini) direto no app: 2 opções para um app, ou todos os que faltam de uma vez. Cada app agora tem as mesmas formas de pôr o ícone: criar com IA, galeria ou pedir só a imagem a outra IA. O pacote é atualizado na hora. Ajustes mostra o gasto com IA e a chave do Gemini.",
+  "apk": "meus-icones-1.8.apk",
+  "tamanho": 53064529
 }
