@@ -1,7 +1,7 @@
 {
-  "codigo": 9,
-  "nome": "1.9",
-  "notas": "Tela inicial mais simples: mostra só o que falta no pacote em uso, com o botão Resolver. Tocar em qualquer ícone abre a troca dele: gerar 2 opções com o Gemini (aparecem assim que ficam prontas), galeria ou pedir a outra IA. Você vê a opção junto dos outros ícones antes de usar. Outros pacotes ficam em Criar para vários pacotes, escolhendo um por um. Bordas dos ícones gerados mais lisas. Novo: Enviar o app em Ajustes, já com a chave e, se quiser, com os seus ícones.",
-  "apk": "meus-icones-1.9.apk",
-  "tamanho": 53081095
+  "codigo": 10,
+  "nome": "1.10",
+  "notas": "A aba Prévia virou Temas. Monte o tema inteiro (papel de parede, cores, ícones, pastas, barra de favoritos, painel, notificações, volume e teclado), salve em Meus temas e troque quando quiser. Novo: Aplicar no celular. O app abre o Theme Park, o Home Up e a tela inicial e toca por você, com animação ou mostrando os toques, e você pode parar quando quiser. Pastas agora têm uma cor só, no claro e no escuro.",
+  "apk": "meus-icones-1.10.apk",
+  "tamanho": 53311651
 }
