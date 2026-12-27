@@ -1,7 +1,7 @@
 {
-  "codigo": 16,
-  "nome": "1.16",
-  "notas": "Corrigido: ao aplicar o tema, o app parava assim que abria o Theme Park (o Samsung congelava o app em segundo plano). Agora ele mostra a notificação Aplicando o tema e vai até o fim. Volume e Teclado são opções separadas, e as cores do claro e do escuro não ficam mais trocadas.",
-  "apk": "meus-icones-1.16.apk",
+  "codigo": 17,
+  "nome": "1.17",
+  "notas": "Foto escolhida sozinha: se a Galeria abrir em Álbuns, dentro de um álbum ou sem o título Hoje, o app vai para Fotos e pega a mais nova. Também funciona se abrir o Google Fotos. Cada tema guarda o seu pacote de ícones (linha Pacote de ícones na aba Início). Se a Acessibilidade travar depois de atualizar, o app avisa e abre a tela para religar.",
+  "apk": "meus-icones-1.17.apk",
   "tamanho": 53311843
 }
