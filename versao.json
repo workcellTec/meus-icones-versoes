@@ -1,7 +1,7 @@
 {
-  "codigo": 11,
-  "nome": "1.11",
-  "notas": "Temas em lista: abra Meus temas para Aplicar, Editar ou Criar tema. O editor tem abas (Painel, Início, Avisos, Teclado, Volume) com uma linha por item. Agora dá para escolher a transparência do fundo do painel, das caixas e da notificação. Se o desfoque falhar, as cores são aplicadas mesmo assim. Ao aplicar, o app escolhe a imagem e estica o recorte sozinho.",
-  "apk": "meus-icones-1.11.apk",
+  "codigo": 12,
+  "nome": "1.12",
+  "notas": "Correções ao aplicar o tema: o app espera a Galeria abrir antes de desistir de escolher a imagem sozinho, e estica o recorte mesmo quando você escolhe a imagem. Pastas com aviso de notificação não são mais tratadas como novas, e as pastas voltam a receber o tema.",
+  "apk": "meus-icones-1.12.apk",
   "tamanho": 53328055
 }
