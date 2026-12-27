@@ -1,7 +1,7 @@
 {
-  "codigo": 17,
-  "nome": "1.17",
-  "notas": "Foto escolhida sozinha: se a Galeria abrir em Álbuns, dentro de um álbum ou sem o título Hoje, o app vai para Fotos e pega a mais nova. Também funciona se abrir o Google Fotos. Cada tema guarda o seu pacote de ícones (linha Pacote de ícones na aba Início). Se a Acessibilidade travar depois de atualizar, o app avisa e abre a tela para religar.",
-  "apk": "meus-icones-1.17.apk",
+  "codigo": 18,
+  "nome": "1.18",
+  "notas": "Em Aplicar no celular, a linha Ícones tem o botão Trocar: escolha qualquer estilo seu (Ondas, Noite AMOLED, Noite Profunda...) e ele fica guardado no tema. A foto continua sendo escolhida sozinha.",
+  "apk": "meus-icones-1.18.apk",
   "tamanho": 53311843
 }
