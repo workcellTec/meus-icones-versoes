@@ -1,7 +1,7 @@
 {
-  "codigo": 18,
-  "nome": "1.18",
-  "notas": "Em Aplicar no celular, a linha Ícones tem o botão Trocar: escolha qualquer estilo seu (Ondas, Noite AMOLED, Noite Profunda...) e ele fica guardado no tema. A foto continua sendo escolhida sozinha.",
-  "apk": "meus-icones-1.18.apk",
-  "tamanho": 53311843
+  "codigo": 19,
+  "nome": "1.19",
+  "notas": "Corrigido: na Barra de favoritos, o app às vezes dava 'não achei a lista de imagens' porque o recorte do Home Up abria uns segundos depois. Agora ele espera o recorte, toca em Aplicar e confirma.",
+  "apk": "meus-icones-1.19.apk",
+  "tamanho": 53328231
 }
