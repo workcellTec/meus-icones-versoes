@@ -1,7 +1,7 @@
 {
-  "codigo": 15,
-  "nome": "1.15",
-  "notas": "Em Aplicar no celular, Volume e Teclado agora são opções separadas. Corrigido: painel, volume e teclado ficavam com as cores do modo claro no escuro (e vice-versa) quando o celular estava no modo escuro.",
-  "apk": "meus-icones-1.15.apk",
-  "tamanho": 53311651
+  "codigo": 16,
+  "nome": "1.16",
+  "notas": "Corrigido: ao aplicar o tema, o app parava assim que abria o Theme Park (o Samsung congelava o app em segundo plano). Agora ele mostra a notificação Aplicando o tema e vai até o fim. Volume e Teclado são opções separadas, e as cores do claro e do escuro não ficam mais trocadas.",
+  "apk": "meus-icones-1.16.apk",
+  "tamanho": 53311843
 }
