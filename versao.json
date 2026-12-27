@@ -1,7 +1,7 @@
 {
-  "codigo": 13,
-  "nome": "1.13",
-  "notas": "As pastas recebem o tema todas de uma vez, sem a lista de pastas novas (criar ou apagar pasta não muda nada). Na barra de favoritos, o app escolhe a imagem sozinho e toca em Apply direto.",
-  "apk": "meus-icones-1.13.apk",
+  "codigo": 14,
+  "nome": "1.14",
+  "notas": "Corrigido: painel, volume e teclado ficavam com as cores do modo claro no escuro (e vice-versa) quando o celular estava no modo escuro. Agora o app começa pelo modo em que o celular está.",
+  "apk": "meus-icones-1.14.apk",
   "tamanho": 53311651
 }
