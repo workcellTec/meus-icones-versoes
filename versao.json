@@ -1,7 +1,7 @@
 {
-  "codigo": 14,
-  "nome": "1.14",
-  "notas": "Corrigido: painel, volume e teclado ficavam com as cores do modo claro no escuro (e vice-versa) quando o celular estava no modo escuro. Agora o app começa pelo modo em que o celular está.",
-  "apk": "meus-icones-1.14.apk",
+  "codigo": 15,
+  "nome": "1.15",
+  "notas": "Em Aplicar no celular, Volume e Teclado agora são opções separadas. Corrigido: painel, volume e teclado ficavam com as cores do modo claro no escuro (e vice-versa) quando o celular estava no modo escuro.",
+  "apk": "meus-icones-1.15.apk",
   "tamanho": 53311651
 }
