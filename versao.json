@@ -1,7 +1,7 @@
 {
-  "codigo": 10,
-  "nome": "1.10",
-  "notas": "A aba Prévia virou Temas. Monte o tema inteiro (papel de parede, cores, ícones, pastas, barra de favoritos, painel, notificações, volume e teclado), salve em Meus temas e troque quando quiser. Novo: Aplicar no celular. O app abre o Theme Park, o Home Up e a tela inicial e toca por você, com animação ou mostrando os toques, e você pode parar quando quiser. Pastas agora têm uma cor só, no claro e no escuro.",
-  "apk": "meus-icones-1.10.apk",
-  "tamanho": 53311651
+  "codigo": 11,
+  "nome": "1.11",
+  "notas": "Temas em lista: abra Meus temas para Aplicar, Editar ou Criar tema. O editor tem abas (Painel, Início, Avisos, Teclado, Volume) com uma linha por item. Agora dá para escolher a transparência do fundo do painel, das caixas e da notificação. Se o desfoque falhar, as cores são aplicadas mesmo assim. Ao aplicar, o app escolhe a imagem e estica o recorte sozinho.",
+  "apk": "meus-icones-1.11.apk",
+  "tamanho": 53328055
 }
