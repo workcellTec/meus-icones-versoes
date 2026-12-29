@@ -1,7 +1,7 @@
 {
-  "codigo": 20,
-  "nome": "1.20",
-  "notas": "Novo: montar um estilo à mão, foto por foto. Em Estilos > Novo estilo > Montar à mão (ou Montar à mão dentro de um estilo que já existe), toque em cada app e escolha a imagem. Nada é instalado a cada troca: só quando você toca em Terminar e instalar.",
-  "apk": "meus-icones-1.20.apk",
+  "codigo": 21,
+  "nome": "1.21",
+  "notas": "Novo jeito de mexer nos pacotes: toque no app para trocar o ícone vendo o original e o do tema; o Gemini gera uma imagem por vez; nada instala sozinho, só no botão do pacote; importar não troca os ícones que você escolheu à mão.",
+  "apk": "meus-icones-1.21.apk",
   "tamanho": 53328231
 }
